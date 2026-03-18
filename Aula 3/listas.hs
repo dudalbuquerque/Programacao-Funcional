@@ -26,7 +26,6 @@ sumpairs [] = []
 -- sumpairs (pair1:pairs) = (x + y) : sumpairs pairs
 sumpairs ((x,y):pairs) = (x + y) : sumpairs pairs
 
-
            
 main :: IO ()
 main = do
